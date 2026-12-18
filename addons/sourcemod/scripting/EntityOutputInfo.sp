@@ -89,7 +89,7 @@ public Plugin myinfo =
 	name		= "Entity Output Info",
 	author		= "Botox, Addie, Dolly, .Rushaway",
 	description	= "Advanced entity output manipulation API",
-	version		= "1.2.6",
+	version		= "1.2.7",
 	url			= "https://github.com/srcdslab"
 };
 
